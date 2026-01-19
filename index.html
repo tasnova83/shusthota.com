@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!-------Navbar section start------> 
+<div class="menu-container">
+    <div class="logo">
+      <i class="fa-solid fa-stethoscope"></i>
+      <h2>Shusthota.com</h2>
+    </div>
+
+    <div class="menu-item">
+      <ul>
+        <li class="active2"><a href="index.html"><span class="nav-text">Home</span></a></li>
+        <li><a href="#"><span class="nav-text">Find Doctor</span></a>
+          <ul>
+            <li><a href="finddoctor.html">By Disease</a></li>
+            <li><a href="doctor.html">All Doctor</a></li>
+            <li><a href="telemedicine.html">Telemedicine</a></li>
+          </ul>
+        </li>
+        <li><a href="appointment.html"><span class="nav-text">Appointment</span></a></li>
+        <li><a href="emergency.html"><span class="nav-text">Emergency</span></a>
+        <ul>
+            <li><a href="emergency.html">Ambulance</a></li>
+           <li><a href="emergency.html">On Call Doctor</a></li>
+           <li><a href="emergency.html">Medicine</a></li>
+           <li><a href="emergency.html">Blood</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact"><span class="nav-text">Contact</span></a></li>
+      </ul>
+    </div>
+
+    <div class="menu-button">
+      <button class="btn"><a href="login.html">Login/Register</a></button>
+    </div>
+    
+
+    <div class="menu-icon2">
+      <i class="fa-solid fa-bars mobile-show"></i>
+      <i class="fa-solid fa-xmark mobile-hide"></i>
+    </div>
+
+</div>
+
+<!----Mobile Menu Start----->
+<div class="mobile-menu">
+
+  <ul>
+    <li><a href="index.html" class="click-menu">Home</a></li>
+
+    <li class="mobile-dropdown">
+      <div class="mobile-link">
+        <span>Find Doctor</span>
+        <i class="fa-solid fa-angle-down"></i>
+      </div>
+      <ul class="mobile-submenu">
+        <li><a href="finddoctor.html">By Disease</a></li>
+        <li><a href="doctor.html">All Doctor</a></li>
+        <li><a href="telemedicine.html">Telemedicine</a></li>
+      </ul>
+    </li>
+
+    <li><a href="appointment.html" class="click-menu">Appointment</a></li>
+
+    <li class="mobile-dropdown">
+      <div class="mobile-link">
+        <span>Emergency</span>
+        <i class="fa-solid fa-angle-down"></i>
+      </div>
+      <ul class="mobile-submenu">
+        <li><a href="emergency.html">Ambulance</a></li>
+        <li><a href="emergency.html">On Call Doctor</a></li>
+        <li><a href="emergency.html">Medicine</a></li>
+        <li><a href="emergency.html">Blood</a></li>
+      </ul>
+    </li>
+
+    <li><a href="#contact" class="click-menu">Contact</a></li>
+
+    <li class="mobile-btn">
+      <button><a href="login.html">Login/Register</a></button>
+    </li>
+  </ul>
+
+</div>
+<!----Mobile Menu End----->
+
+
+<!-------Navbar section end------> 
+
+<section id="home" class="hero-container">
+
+  <div class="hero-content">
+    <h1>
+      Get Quality Healthcare in Minutes-<br>
+      Book Appointment, Find Doctor,<br>
+      and Access Emergency Services Instantly!
+    </h1>
+    <p>
+      No more waiting rooms, no more endless calls.
+      Your health, your way, anytime, anywhere.
+    </p>
+  </div>
+  <div class="newsletter-box">
+  <input type="search" placeholder="Search for doctors, appointment or services..." />
+  <button>Search</button>
+  </div>
+
+
+  <div class="how-it-work">
+
+    <div class="w-card">
+      <img src="img/doctor.jpeg" alt="Doctor">
+      <h2>Find Best Doctors</h2>
+      <p>Find the right doctor based on disease, specialty, and patient reviews.</p>
+    </div>
+
+    <div class="w-card">
+      <img src="img/appointment.jpg" alt="Appointment">
+      <h2>Book Appointment</h2>
+      <p>Book doctor appointments easily at your preferred time without waiting.</p>
+    </div>
+
+    <div class="w-card">
+      <img src="img/ambulance.jpeg" alt="Emergency">
+      <h2>Emergency Services</h2>
+      <p>Get fast access to ambulance and emergency medical support anytime.</p>
+    </div>
+
+    <div class="w-card">
+      <img src="img/telemedicine.jpg" alt="Telemedicine">
+      <h2>Telemedicine Services</h2>
+      <p>Find the right doctor online based on disease, specialty, and reviews.</p>
+    </div>
+
+    <div class="w-card">
+      <img src="img/medicine.jpg" alt="Medicine">
+      <h2>Medicines Delivery</h2>
+      <p>Order prescribed medicines online and get safe home delivery.</p>
+    </div>
+
+  </div>
+
+
+
+</section>
+<!------ Hero Section End ------->
+
+<!------Find doctor section Start------->
+<section id="specialization" class="specialization-section">
+  <div class="section-header">
+  <h2>Find Doctor by Specialization</h2>
+  <p>Choose a specialization and connect with trusted doctors instantly.</p>
+</div>
+
+  <div class="spec-container">
+    
+    <div class="spec-card">
+      <img src="icon/heart.png" alt="Cardiologist">
+      <h3>Cardiologist</h3>
+      <a href="doctor.html" class="spec-btn">View Doctors</a>
+    </div>
+
+    <div class="spec-card">
+      <img src="icon/medicine.png" alt="Medicine Specialist">
+      <h3>Medicine Specialist</h3>
+      <a href="doctor.html" class="spec-btn">View Doctors</a>
+    </div>
+
+    <div class="spec-card">
+      <img src="icon/baby.png" alt="Pediatrician">
+      <h3>Pediatrician</h3>
+      <a href="doctor.html" class="spec-btn">View Doctors</a>
+    </div>
+
+    <div class="spec-card">
+      <img src="icon/bone.png" alt="Orthopedic">
+      <h3>Orthopedic</h3>
+      <a href="doctor.html" class="spec-btn">View Doctors</a>
+    </div>
+
+    <div class="spec-card">
+      <img src="icon/kidney.png" alt="Nephrologist">
+      <h3>Nephrologist</h3>
+      <a href="doctor.html" class="spec-btn">View Doctors</a>
+    </div>
+
+    <div class="spec-card">
+      <img src="icon/brain.png" alt="Neurologist">
+      <h3>Neurologist</h3>
+      <a href="doctor.html" class="spec-btn">View Doctors</a>
+    </div>
+  </div>
+  <div class="view-all-btn">
+  <a href="finddoctor.html">View All</a>
+</div>
+</section>
+<!------Find doctor section End------->
+
+
+<!------doctor section start------->
+<section class="doctor-section">
+  <div class="docsection-header">
+  <h2>Our Top Doctors</h2>
+  <p>Expert doctors dedicated to providing you the best care.</p>
+</div>
+
+<div class="doctor-container">
+
+<!-- 1 -->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Mohammad Nasir Uddin</h2>
+    <h3>MBBS, BCS (Health)<br>D-card (Cardiology)</h3>
+    <h4>Cardiologist</h4>
+    <h5>
+      Chamber: Vital-Research Unit-2, Feni.<br>
+      Availablity:
+      <span style="font-weight: 200;"> 10 AM to 2 PM<br> (Saturday to Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+
+<!-- 2 -->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/f-doc.png"></div>
+  <div class="doctor-info">
+    <h2>Dr. Shamima Akter</h2>
+    <h3>MBBS;<br>FCPS (Obs & Gynecology)</h3>
+    <h4>Gynecologist</h4>
+    <h5>
+      Chamber: Vital Research Unit-2, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">5 pm to 9 pm<br>(Saturday to Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!-- 3 -->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/f-doc.png"></div>
+  <div class="doctor-info">
+    <h2>Dr. Farhana Sultana</h2>
+    <h3>MBBS; BCS (ENT)<br>FCPS (ENT)</h3>
+    <h4>ENT Specialist</h4>
+    <h5>
+      Chamber: Noorul Rasel Hospital, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">9 am to 1 pm<br>(Sunday to Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!-- 4 -->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Galib Muhammad</h2>
+    <h3>MBBS;<br>MD (Medical Oncology)</h3>
+    <h4>Oncologist</h4>
+    <h5>
+      Chamber: Mision Hospital, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">9 am to 3 pm<br>(Wednesday & Saturday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+
+</div>
+<div class="view-all-btnd">
+  <a href="doctor.html">View All</a>
+</div>
+
+</section>
+<!------doctor section end------->
+
+
+<!------emergency Section Start------>
+<section class="emergency-section">
+  <h2 class="emsection-title">Emergency Services</h2>
+  <p class="emsection-subtitle">
+    Quick access to life-saving medical services during emergencies.
+  </p>
+
+  <div class="emergency-cards">
+    <div class="emergency-card">
+      <img src="img/ambulenc.png">
+      <h3>Ambulance</h3>
+      <p>Quick ambulance support for emergency situations.</p>
+    </div>
+
+    <div class="emergency-card">
+      <img src="img/oncall.png">
+      <h3>On-Call Doctor</h3>
+      <p>Consult an available doctor instantly during emergencies.</p>
+    </div>
+
+    <div class="emergency-card">
+      <img src="img/medicin.png">
+      <h3>Emergency Medicine</h3>
+      <p>Essential medicines available during critical conditions.</p>
+    </div>
+
+    <div class="emergency-card">
+      <img src="img/blod.png">
+      <h3>Blood Service</h3>
+      <p>Emergency blood support when it matters the most.</p>
+    </div>
+
+  </div>
+  <div class="view-all-btne">
+  <a href="emergency.html">View Details</a>
+</div>
+</section>
+<!------emergency Section End ------>
+
+<!-------footer section start------>
+<div id="contact" class="footer-container">
+  <div class="col-1">
+    <div class="logo2">
+      <i class="fa-solid fa-stethoscope"></i>
+      <h2>Shusthota.com</h2>
+      </div>
+      <p>Shusthota.com is a smart healthcare platform that helps you find trusted doctors, book appointments, access telemedicine, and get emergency support anytime, anywhere.</p>
+  <div class="icon">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin-in"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+    </div>
+  
+  <div class="col-2">
+          <h1>Quick Links</h1>
+          <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Doctor</a></li>
+            <li><a href="">Appointment</a></li>
+            <li><a href="">Emergency</a></li>
+          </ul>
+  </div>
+  <div class="col-3">
+    <h1>For Patients</h1>
+          <ul>
+            <li><a href="">My Account</a></li>
+            <li><a href="">My Appointments</a></li>
+            <li><a href="">Prescription</a></li>
+            <li><a href="">Health Tips</a></li>
+          </ul>
+  </div>
+  <div class="col-4">
+    <h1>Contact Info</h1>
+          <ul>
+            <li><a href="">+0123456789</a></li>
+            <li><a href="">example@gmail.com</a></li>
+            <li><a href="">Feni. Bangladesh</a></li>
+          </ul>
+  </div>
+</div>
+ <div class="footer-bottom">
+    © 2026 Shusthota.com All Rights Reserved.
+  </div>
+
+<!-------footer section end------>
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>

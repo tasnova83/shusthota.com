@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Doctor</title>
+    <link rel="stylesheet" href="doctor.css">
+    <link rel="stylesheet" href="docres.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!-------Navbar section start------> 
+<div class="menu-container">
+    <div class="logo">
+      <i class="fa-solid fa-stethoscope"></i>
+      <h2>Shusthota.com</h2>
+    </div>
+
+    <div class="menu-item">
+      <ul>
+        <li ><a href="index.html"><span class="nav-text">Home</span></a></li>
+        <li class="active2"><a href=""><span class="nav-text">Find Doctor</span></a>
+          <ul>
+            <li><a href="finddoctor.html">By Disease</a></li>
+            <li><a href="doctor.html">All Doctor</a></li>
+            <li><a href="telemedicine.html">Telemedicine</a></li>
+          </ul>
+        </li>
+        <li><a href="appointment.html"><span class="nav-text">Appointment</span></a></li>
+        <li><a href="emergency.html"><span class="nav-text">Emergency</span></a>
+        <ul>
+            <li><a href="emergency.html">Ambulance</a></li>
+           <li><a href="emergency.html">On Call Doctor</a></li>
+           <li><a href="emergency.html">Medicine</a></li>
+           <li><a href="emergency.html">Blood</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact"><span class="nav-text">Contact</span></a></li>
+      </ul>
+    </div>
+
+    <div class="menu-button">
+      <button class="btn"><a href="login.html">Login/Register</a></button>
+    </div>
+
+    <div class="menu-icon2">
+      <i class="fa-solid fa-bars mobile-show"></i>
+      <i class="fa-solid fa-xmark mobile-hide"></i>
+    </div>
+
+</div>
+
+<!----Mobile Menu Start----->
+<div class="mobile-menu">
+
+  <ul>
+    <li><a href="#home" class="click-menu">Home</a></li>
+
+    <li class="mobile-dropdown">
+      <div class="mobile-link">
+        <span>Find Doctor</span>
+        <i class="fa-solid fa-angle-down"></i>
+      </div>
+      <ul class="mobile-submenu">
+        <li><a href="finddoctor.html">By Disease</a></li>
+        <li><a href="doctor.html">All Doctor</a></li>
+        <li><a href="telemedicine.html">Telemedicine</a></li>
+      </ul>
+    </li>
+
+    <li><a href="appointment.html" class="click-menu">Appointment</a></li>
+
+    <li class="mobile-dropdown">
+      <div class="mobile-link">
+        <span>Emergency</span>
+        <i class="fa-solid fa-angle-down"></i>
+      </div>
+      <ul class="mobile-submenu">
+        <li><a href="emergency.html">Ambulance</a></li>
+        <li><a href="emergency.html">On Call Doctor</a></li>
+        <li><a href="emergency.html">Medicine</a></li>
+        <li><a href="emergency.html">Blood</a></li>
+      </ul>
+    </li>
+
+    <li><a href="#contact" class="click-menu">Contact</a></li>
+
+    <li class="mobile-btn">
+      <button><a href="login.html">Login/Register</a></button>
+    </li>
+  </ul>
+
+</div>
+<!----Mobile Menu End----->
+<!-------Navbar section end------>
+
+<!------doctor section start------->
+<section class="doctor-section">
+  <div class="docsection-header">
+  <h2>Our Top Doctors</h2>
+  <p>Expert doctors dedicated to providing you the best care.</p>
+  </div>
+<div class="doctor-container">
+
+<!-- 1 -->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Mohammad Nasir Uddin</h2>
+    <h3>MBBS, BCS (Health)<br>D-card (Cardiology)</h3>
+    <h4>Cardiologist</h4>
+    <h5>
+      Chamber: Vital-Research Unit-2, Feni.<br>
+      Availablity:
+      <span style="font-weight: 200;"> 10 AM to 2 PM<br> (Saturday to Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+
+<!--2--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Imam Hossain Mamun</h2>
+    <h3>MBBS; BCS (Health)<br>FCPS (Medicine)</h3>
+    <h4>Medicine Specialist</h4>
+    <h5>
+      Chamber: Medinova Hospital, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">10 am to 1 pm<br>(Every Friday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--3--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. M. Jahangir Alam</h2>
+    <h3>MBBS; BCS (Health)<br>FCPS (Pediatric)</h3>
+    <h4>Pediatrician</h4>
+    <h5>
+      Chamber: Vital Research Unit-2, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">10 am to 2 pm<br>(Saturday to Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--4--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Md Kamal Uddin</h2>
+    <h3>MBBS; BCS (Health)<br>D-Ortho</h3>
+    <h4>Orthopedic</h4>
+    <h5>
+      Chamber: ZU Model Hospital, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">4 pm to 8 pm<br>(Tuesday & Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--5--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Md. Tanvir Hasan</h2>
+    <h3>MBBS; BCS (Health)<br>MD (Nephrology)</h3>
+    <h4>Nephrologist</h4>
+    <h5>
+      Chamber: Al-Baraka Hospital, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">8 am to 2 pm<br>(Every Friday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--6--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Nazmul Hoque Munna</h2>
+    <h3>MBBS; BCS (Health)<br>MD (Neurology)</h3>
+    <h4>Neurologist</h4>
+    <h5>
+      Chamber: Vital Research Unit-2, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">6 pm to 8 pm<br>(Every Friday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--7--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Md Zohirul Islam</h2>
+    <h3>MBBS; MS (Eye)</h3>
+    <h4>Ophthalmologist</h4>
+    <h5>
+      Chamber: Diabetes Hospital, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">8 am to 2 pm<br>(Saturday to Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--8--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/f-doc.png"></div>
+  <div class="doctor-info">
+    <h2>Dr. Farhana Sultana</h2>
+    <h3>MBBS; BCS (ENT)<br>FCPS (ENT)</h3>
+    <h4>ENT Specialist</h4>
+    <h5>
+      Chamber: Noorul Rasel Hospital, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">9 am to 1 pm<br>(Sunday to Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--9--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Md. Salah Uddin</h2>
+    <h3>BDS; FCPS</h3>
+    <h4>Dental Surgeon</h4>
+    <h5>
+      Chamber: Al-Amin Hospital Ltd., Feni.<br>
+      Availability:
+      <span style="font-weight:200;">10 am to 8 pm<br>(Saturday to Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--10--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Galib Muhammad</h2>
+    <h3>MBBS;<br>MD (Medical Oncology)</h3>
+    <h4>Oncologist</h4>
+    <h5>
+      Chamber: Misam Hospital, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">9 am to 3 pm<br>(Wednesday & Saturday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--11--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Md Nazmul Hoque</h2>
+    <h3>MBBS;<br>MD (Gastroenterology)</h3>
+    <h4>Gastroenterologist</h4>
+    <h5>
+      Chamber: Vital Research Unit-1, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">10 am to 3 pm<br>(Saturday & Wednesday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--12--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Md. Hossne Sadat</h2>
+    <h3>MBBS; BCS (Health)<br>MD (Chest Disease)</h3>
+    <h4>Pulmonologist</h4>
+    <h5>
+      Chamber: Vital Research Unit-1, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">3 pm to 8 pm<br>(Every Friday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--13--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/f-doc.png"></div>
+  <div class="doctor-info">
+    <h2>Dr. Tasnuva Shafi Beg</h2>
+    <h3>MBBS;<br>FCPS (Dermatology)</h3>
+    <h4>Dermatologist</h4>
+    <h5>
+      Chamber: Shimray Hospital, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">4 pm to 8 pm<br>(Every Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--14--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/f-doc.png"></div>
+  <div class="doctor-info">
+    <h2>Dr. Shamima Akter</h2>
+    <h3>MBBS;<br>FCPS (Obs & Gynecology)</h3>
+    <h4>Gynecologist</h4>
+    <h5>
+      Chamber: Vital Research Unit-2, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">5 pm to 9 pm<br>(Saturday to Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--15--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. M. Saifuddin</h2>
+    <h3>MBBS; BCS (Health)<br>MD (Endocrinology)</h3>
+    <h4>Endocrinologist</h4>
+    <h5>
+      Chamber: Al-Amin Hospital Ltd., Feni.<br>
+      Availability:
+      <span style="font-weight:200;">5 pm to 8 pm<br>(Saturday to Thursday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+<!--16--->
+<div class="doctor-card">
+  <div class="doctor-img"><img src="img/doc.jpg"></div>
+  <div class="doctor-info">
+    <h2>Dr. Md Kamrul Hasan</h2>
+    <h3>MBBS;<br>MD (Hepatology)</h3>
+    <h4>Hepatologist</h4>
+    <h5>
+      Chamber: Shimray Square Lab Hospital, Feni.<br>
+      Availability:
+      <span style="font-weight:200;">3 pm to 6 pm<br>(Saturday to Wednesday)</span>
+    </h5>
+    <a class="book-btn">Book Appointment</a>
+  </div>
+</div>
+
+
+</div>
+</section>
+<!------doctor section end------->
+
+<!-------footer section start------>
+<div id="contact" class="footer-container">
+  <div class="col-1">
+    <div class="logo2">
+      <i class="fa-solid fa-stethoscope"></i>
+      <h2>Shusthota.com</h2>
+      </div>
+      <p>Shusthota.com is a smart healthcare platform that helps you find trusted doctors, book appointments, access telemedicine, and get emergency support anytime, anywhere.</p>
+      <div class="icon">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin-in"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div> 
+    </div>
+  <div class="col-2">
+          <h1>Quick Links</h1>
+          <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Doctor</a></li>
+            <li><a href="">Appointment</a></li>
+            <li><a href="">Emergency</a></li>
+          </ul>
+  </div>
+  <div class="col-3">
+    <h1>For Patients</h1>
+          <ul>
+            <li><a href="">My Account</a></li>
+            <li><a href="">My Appointments</a></li>
+            <li><a href="">Prescription</a></li>
+            <li><a href="">Health Tips</a></li>
+          </ul>
+  </div>
+  <div class="col-4">
+    <h1>Contact Info</h1>
+          <ul>
+            <li><a href="">+0123456789</a></li>
+            <li><a href="">example@gmail.com</a></li>
+            <li><a href="">Feni. Bangladesh</a></li>
+          </ul>
+  </div>
+</div>
+ <div class="footer-bottom">
+    © 2026 Shusthota.com All Rights Reserved.
+  </div>
+
+<!-------footer section end------>
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="doctor.js"></script>
+
+</body>
+</html>

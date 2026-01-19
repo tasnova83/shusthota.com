@@ -1,0 +1,260 @@
+@media (max-width: 1024px) {
+
+  /* ===== Navbar ===== */
+  .menu-container {
+    padding: 0 20px;
+  }
+
+  .logo h2 {
+    font-size: 22px;
+  }
+
+  .menu-item {
+    width: 55%;
+  }
+
+  .menu-item ul {
+    gap: 18px;
+  }
+
+  .menu-item ul li a {
+    font-size: 16px;
+  }
+
+  .menu-button button {
+    padding: 8px 10px;
+    font-size: 15px;
+  }
+
+  /* ===== Doctor Section ===== */
+  .doctor-container {
+    gap: 30px;
+    padding: 25px;
+  }
+
+  .doctor-card {
+    width: 420px;
+    height: auto;
+  }
+
+  .doctor-img {
+    width: 150px;
+    height: 170px;
+  }
+
+  .doctor-img img {
+    width: 150px;
+    height: 160px;
+  }
+
+  .doctor-info h2 {
+    font-size: 18px;
+  }
+
+  .doctor-info h3,
+  .doctor-info h4 {
+    font-size: 16px;
+  }
+
+  /* ===== Footer ===== */
+  .footer-container {
+    height: auto;
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+  }
+
+  .col-1 {
+    width: 30%;
+  }
+
+  .col-2,
+  .col-3,
+  .col-4 {
+    width: 20%;
+  }
+}
+
+@media (max-width: 768px) {
+
+
+  .menu-container {
+    padding: 0 15px;
+  }
+  .logo{
+    width: 30%;
+  }
+  .menu-item,
+  .menu-button{
+    display: none;
+  }
+
+  .menu-icon2{
+    display: block;
+  }
+.doctor-container {
+    gap: 30px;
+    padding: 25px;
+  }
+
+  .doctor-card {
+    width: 420px;
+    height: auto;
+  }
+
+  .doctor-img {
+    width: 150px;
+    height: 170px;
+  }
+
+  .doctor-img img {
+    width: 150px;
+    height: 160px;
+  }
+
+  .doctor-info h2 {
+    font-size: 15px;
+  }
+
+  .doctor-info h3,
+  .doctor-info h4 {
+    font-size: 18px;
+  }
+
+  
+  .footer-container {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .col-1,
+  .col-2,
+  .col-3,
+  .col-4 {
+    width: 40%;
+    text-align: center;
+  }
+
+  .col-2 h1,
+  .col-3 h1,
+  .col-4 h1 {
+    padding-left: 0;
+  }
+
+  .col-2 ul li,
+  .col-3 ul li,
+  .col-4 ul li {
+    padding-left: 0;
+  }
+
+  .logo2 {
+    justify-content: center;
+    margin-left: 0;
+  }
+
+  .icon {
+    display: flex;
+    justify-content: center;
+  }
+
+}
+
+
+@media (max-width: 576px) {
+
+  
+  .menu-container {
+    padding: 0 10px;
+  }
+
+  .logo h2 {
+    width: 20%;
+    font-size: 20px;
+  }
+
+  .menu-item,
+  .menu-button {
+    display: none;
+  }
+
+  .menu-icon2 {
+    display: block;
+  }
+
+  .menu-icon2 i {
+    font-size: 22px;
+  }
+    
+  .doctor-container {
+    gap: 30px;
+    padding: 25px;
+  }
+
+  .doctor-card {
+    width: 420px;
+    height: auto;
+  }
+
+  .doctor-img {
+    width: 150px;
+    height: 170px;
+  }
+
+  .doctor-img img {
+    width: 150px;
+    height: 160px;
+  }
+
+  .doctor-info h2 {
+    font-size: 18px;
+  }
+
+  .doctor-info h3,
+  .doctor-info h4 {
+    font-size: 16px;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    height: auto;
+    padding-bottom: 20px;
+    justify-content: center;
+  }
+
+  .col-1,
+  .col-2,
+  .col-3,
+  .col-4 {
+    width: 95%;
+    margin: 10px 0;
+    text-align: center;
+  }
+  .col-1 p{
+    text-align: center;
+    padding-right: 10px;
+  }
+  .col-2 h1,
+  .col-3 h1,
+  .col-4 h1 {
+    padding-top: 10px;
+  }
+
+  .col-2 ul li,
+  .col-3 ul li,
+  .col-4 ul li {
+    padding-left: 0;
+    padding-top: 12px;
+  }
+
+  .logo2 {
+    justify-content: center;
+    margin-left: 0;
+  }
+
+  .icon {
+    display: flex;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,222 @@
+@media (max-width: 1024px) {
+
+  .menu-container {
+    padding: 0 25px;
+  }
+  .logo{
+    width: 30%;
+  }
+  .menu-item {
+    width: 60%;
+  }
+  .login-form {
+  max-width: 520px;
+  margin-top: 50px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  margin-left: 150px;
+  }
+
+  .footer-container {
+    height: auto;
+    flex-wrap: wrap;
+    padding-bottom: 10px;
+  }
+  .logo2 h2{
+    font-size: 22px;
+  }
+  .col-1,
+  .col-2,
+  .col-3,
+  .col-4 {
+    width: 25%;
+    padding: 0;
+    margin: 0;
+  }
+}
+  @media (max-width: 992px) {
+  .menu-item,
+  .menu-button {
+    display: none;
+  }
+
+  .menu-icon2 {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+
+
+  .menu-container {
+    padding: 0 15px;
+  }
+
+  .menu-item,
+  .menu-button {
+    display: none;
+  }
+
+  .menu-icon2 {
+    display: block;
+  }
+
+  .menu-icon2 i {
+    display: block;
+  }
+
+ 
+ /* ===== APPOINTMENT SECTION ===== */
+  .login-form {
+    margin-left: 0;
+    width: 80%;
+    padding: 20px;
+    margin: 30px auto;
+  }
+
+  .login-form-section h2 {
+    font-size: 28px;
+  }
+
+  .login-form-section p {
+    font-size: 18px;
+  }
+
+  .submit-btn {
+    font-size: 15px;
+  }
+
+
+  
+  .footer-container {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .col-1,
+  .col-2,
+  .col-3,
+  .col-4 {
+    width: 50%;
+    text-align: center;
+  }
+
+  .col-2 h1,
+  .col-3 h1,
+  .col-4 h1 {
+    padding-left: 0;
+  }
+
+  .col-2 ul li,
+  .col-3 ul li,
+  .col-4 ul li {
+    padding-left: 0;
+  }
+
+  .logo2 {
+    justify-content: center;
+    margin-left: 0;
+  }
+
+  .icon {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+
+
+@media (max-width: 576px) {
+
+  
+  .menu-container {
+    padding: 0 10px;
+  }
+
+  .logo h2 {
+    width: 20%;
+    font-size: 20px;
+  }
+
+  .menu-item,
+  .menu-button {
+    display: none;
+  }
+
+  .menu-icon2 {
+    display: block;
+  }
+
+  .menu-icon2 i {
+    font-size: 22px;
+  }
+
+ 
+
+  .login-form {
+    width: 95%;
+    margin: 30px auto;
+    padding: 15px;
+  }
+
+  .login-form-section h2 {
+    font-size: 22px;
+  }
+
+  .login-form-section p {
+    font-size: 16px;
+  }
+
+  .submit-btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    height: auto;
+    padding-bottom: 20px;
+    justify-content: center;
+  }
+
+  .col-1,
+  .col-2,
+  .col-3,
+  .col-4 {
+    width: 95%;
+    margin: 10px 0;
+    text-align: center;
+  }
+  .col-1 p{
+    text-align: center;
+    padding-right: 10px;
+  }
+  .col-2 h1,
+  .col-3 h1,
+  .col-4 h1 {
+    padding-top: 10px;
+  }
+
+  .col-2 ul li,
+  .col-3 ul li,
+  .col-4 ul li {
+    padding-left: 0;
+    padding-top: 12px;
+  }
+
+  .logo2 {
+    justify-content: center;
+    margin-left: 0;
+  }
+
+  .icon {
+    display: flex;
+    justify-content: center;
+  }
+}

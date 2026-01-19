@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Doctor</title>
+    <link rel="stylesheet" href="finddoctor.css">
+    <link rel="stylesheet" href="findres.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!-------Navbar section start------> 
+<div class="menu-container">
+    <div class="logo">
+      <i class="fa-solid fa-stethoscope"></i>
+      <h2>Shusthota.com</h2>
+    </div>
+
+    <div class="menu-item">
+      <ul>
+        <li ><a href="index.html"><span class="nav-text">Home</span></a></li>
+        <li class="active2"><a href=""><span class="nav-text">Find Doctor</span></a>
+          <ul>
+            <li><a href="finddoctor.html">By Disease</a></li>
+            <li><a href="doctor.html">All Doctor</a></li>
+            <li><a href="telemedicine.html">Telemedicine</a></li>
+          </ul>
+        </li>
+        <li><a href="appointment.html"><span class="nav-text">Appointment</span></a></li>
+        <li><a href="#emergency"><span class="nav-text">Emergency</span></a>
+        <ul>
+            <li><a href="emergency.html">Ambulance</a></li>
+           <li><a href="emergency.html">On Call Doctor</a></li>
+           <li><a href="emergency.html">Medicine</a></li>
+           <li><a href="emergency.html">Blood</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact"><span class="nav-text">Contact</span></a></li>
+      </ul>
+    </div>
+
+    <div class="menu-button">
+      <button class="btn"><a href="login.html">Login/Register</a></button>
+    </div>
+
+    <div class="menu-icon2">
+      <i class="fa-solid fa-bars mobile-show"></i>
+      <i class="fa-solid fa-xmark mobile-hide"></i>
+    </div>
+
+</div>
+
+<!----Mobile Menu Start----->
+<div class="mobile-menu">
+
+  <ul>
+    <li><a href="index.html" class="click-menu">Home</a></li>
+
+    <li class="mobile-dropdown">
+      <div class="mobile-link">
+        <span>Find Doctor</span>
+        <i class="fa-solid fa-angle-down"></i>
+      </div>
+      <ul class="mobile-submenu">
+        <li><a href="finddoctor.html">By Disease</a></li>
+        <li><a href="doctor.html">All Doctor</a></li>
+        <li><a href="telemedicine.html">Telemedicine</a></li>
+      </ul>
+    </li>
+
+    <li><a href="appointment.html" class="click-menu">Appointment</a></li>
+
+    <li class="mobile-dropdown">
+      <div class="mobile-link">
+        <span>Emergency</span>
+        <i class="fa-solid fa-angle-down"></i>
+      </div>
+      <ul class="mobile-submenu">
+        <li><a href="emergency.html">Ambulance</a></li>
+        <li><a href="emergency.html">On Call Doctor</a></li>
+        <li><a href="emergency.html">Medicine</a></li>
+        <li><a href="emergency.html">Blood</a></li>
+      </ul>
+    </li>
+
+    <li><a href="#contact" class="click-menu">Contact</a></li>
+
+    <li class="mobile-btn">
+      <button>Login / Register</button>
+    </li>
+  </ul>
+
+</div>
+<!----Mobile Menu End----->
+<!-------Navbar section end------>
+
+<!-------Find Doctor section------>
+<section class="specialization-section">
+  <h2>Find Doctor by Specialization</h2>
+  <p>Choose a specialization and connect with trusted doctors instantly.</p>
+
+  <div class="spec-container">
+    
+        <div class="spec-card">
+      <img src="icon/heart.png" alt="Cardiologist">
+      <h3>Cardiologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+
+    <div class="spec-card">
+      <img src="icon/medicine.png" alt="Medicine Specialist">
+      <h3>Medicine Specialist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+
+    <div class="spec-card">
+      <img src="icon/baby.png" alt="Pediatrician">
+      <h3>Pediatrician</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+
+    <div class="spec-card">
+      <img src="icon/bone.png" alt="Orthopedic">
+      <h3>Orthopedic</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+
+    <div class="spec-card">
+      <img src="icon/kidney.png" alt="Nephrologist">
+      <h3>Nephrologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    <div class="spec-card">
+      <img src="icon/brain.png" alt="Nephrologist">
+      <h3>Neurologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    <div class="spec-card">
+      <img src="icon/eye.png" alt="Ophthalmologist">
+      <h3>Ophthalmologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    <div class="spec-card">
+      <img src="icon/throat.png" alt="ENT Specialist">
+      <h3>ENT Specialist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    <div class="spec-card">
+      <img src="icon/tooth.png" alt="Dentist">
+      <h3>Dentist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    <div class="spec-card">
+      <img src="icon/cancer.png" alt="Oncologist">
+      <h3>Oncologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    <div class="spec-card">
+      <img src="icon/stomach.png" alt="Gastroenterologist">
+      <h3>Gastroenterologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    <div class="spec-card">
+      <img src="icon/lungs.png" alt="Pulmonologist">
+      <h3>Pulmonologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    
+    <div class="spec-card">
+      <img src="icon/hives.png" alt="Dermatologist">
+      <h3>Dermatologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+
+    <div class="spec-card">
+      <img src="icon/female-organs.png" alt="Gynecologist">
+      <h3>Gynecologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    <div class="spec-card">
+      <img src="icon/blood-drop.png" alt="Endocrinologist">
+      <h3>Endocrinologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    <div class="spec-card">
+      <img src="icon/liver.png" alt="Hepatologist">
+      <h3>Hepatologist</h3>
+      <a href="#" class="spec-btn">View Doctors</a>
+    </div>
+    
+  </div>
+</section>
+
+<!-------Find Doctor section------>
+
+<!-------footer section start------>
+<div id="contact" class="footer-container">
+  <div class="col-1">
+    <div class="logo2">
+      <i class="fa-solid fa-stethoscope"></i>
+      <h2>Shusthota.com</h2>
+      </div>
+      <p>Shusthota.com is a smart healthcare platform that helps you find trusted doctors, book appointments, access telemedicine, and get emergency support anytime, anywhere.</p>
+      <div class="icon">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin-in"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+    </div>
+  <div class="col-2">
+          <h1>Quick Links</h1>
+          <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Doctor</a></li>
+            <li><a href="">Appointment</a></li>
+            <li><a href="">Emergency</a></li>
+          </ul>
+  </div>
+  <div class="col-3">
+    <h1>For Patients</h1>
+          <ul>
+            <li><a href="">My Account</a></li>
+            <li><a href="">My Appointments</a></li>
+            <li><a href="">Prescription</a></li>
+            <li><a href="">Health Tips</a></li>
+          </ul>
+  </div>
+  <div class="col-4">
+    <h1>Contact Info</h1>
+          <ul>
+            <li><a href="">+0123456789</a></li>
+            <li><a href="">example@gmail.com</a></li>
+            <li><a href="">Feni. Bangladesh</a></li>
+          </ul>
+  </div>
+</div>
+ <div class="footer-bottom">
+    © 2026 Shusthota.com All Rights Reserved.
+  </div>
+</footer>
+<!-------footer section end------>
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="finddoctor.js"></script>
+
+</body>
+</html>
